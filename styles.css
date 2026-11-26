@@ -1,0 +1,15 @@
+body{
+background-color:blue;
+font-family:Arial;
+text-align:center
+}
+input{
+margin:90%;
+padding:20px;
+border:2px;
+}
+button{
+background:blue;
+margin:90%;
+padding:2px;
+}
